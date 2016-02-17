@@ -1,0 +1,2 @@
+* Flesh out code into separate files
+* Essentially follow the design of the parser in project [nattress/simcity-minecraft](https://github.com/nattress/simcity-minecraft) which seems to be very well organized.
